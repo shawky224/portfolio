@@ -60,11 +60,24 @@
         <li><a href="https://shawky224.github.io/dashboard">Dashboard</a> — لوحة تحكم إدارية بـHTML وCSS</li>
         <li>Portfolio — الموقع ده نفسه</li>
       </ul>
+      <button id="addBtn">Add project</button>  
     </section>
 
     <section id="contact">
       <h2>Contact</h2>
       <p>تقدر تكلمني على: sha2wkyreda@gmail.com</p>
     </section>
+    
+    <script>
+      const list = document.querySelector("#projects ul");
+      const btn = document.querySelector("#addBtn");
+
+      btn.addEventListener("click", function () {
+        const item = document.createElement("li");
+        item.textContent = "New project";
+        list.append(item);
+      });
+    </script>
+    
 </body>
 </html>
