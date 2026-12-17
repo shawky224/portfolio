@@ -91,8 +91,10 @@ main{
    color: #38bdf8;
    margin-right: 10px;
 }
-.content button{
+.btn {
     padding: 10px 30px;
+    display: inline-block;
+    margin-top: 25px;
     border-radius: 10px;
     background-color: #38bdf8;
     color:#111827;
@@ -100,9 +102,9 @@ main{
     border: none;
     cursor: pointer;
     transition: 0.3s;
-    margin-top: 10px;
+    text-decoration: none;
 }
-.content button:hover{
+.btn:hover{
    background-color: white;
    transform: translateY(-3px);
    box-shadow: 0 8px 20px rgba(56,189,248,.3);
@@ -126,6 +128,15 @@ footer{
 footer p span{
     color: rgb(224, 229, 234);
     text-transform: capitalize;
+}
+section ul li a{
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+section ul li a:hover{
+   color:#38bdf8;
+}
 }
 @media (max-width: 768px){
     body{
