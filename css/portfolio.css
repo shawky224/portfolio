@@ -137,7 +137,6 @@ section ul li a{
 section ul li a:hover{
    color:#38bdf8;
 }
-}
 @media (max-width: 768px){
     body{
         padding: 20px;
